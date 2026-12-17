@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Алго — Алгоритмын нэвтэрхий толь</title>
+<meta name="description" content="Эрэмбэлэлт, хайлт, массив, өгөгдлийн бүтцийн жишээг алхам алхмаар хөдөлгөж үзээд цаад логикийг нь монгол хэлээр судлаарай.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="fonts/Inter_400Regular.woff" type="font/woff" crossorigin>
+<link rel="preload" as="font" href="fonts/Inter_700Bold.woff" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("algo-theme")||"light"}catch(err){}</script>
+</head>
+<body>
+<header><div class="wrap top">
+  <a href="#" class="brand" aria-label="Алго нүүр"><img src="mark.svg" width="43" height="42" alt="">Алго</a>
+  <nav aria-label="Үндсэн цэс">
+    <button class="nav-btn" id="catalog" aria-haspopup="dialog"><i data-i="grid"></i> Алгоритмууд <i data-i="down"></i></button>
+    <a class="nav-btn" href="#theory" id="theory"><i data-i="chart"></i>Төвөгшил</a>
+  </nav>
+  <button id="finder" aria-haspopup="dialog" aria-label="Алгоритм хайх"><i data-i="search"></i><span>Алгоритм хайх...</span><kbd>/</kbd></button>
+  <button id="theme" class="ico" aria-label="Өнгөний горим"></button>
+</div></header>
+<main id="main" class="wrap"></main>
+<footer class="wrap"><span>Алго · Алгоритмын нэвтэрхий толь</span><button id="footNav"><i data-i="grid"></i>Бүх сэдэв</button></footer>
+<div id="library" class="veil" hidden>
+  <section class="dialog" aria-modal="true" role="dialog" aria-labelledby="dialog-title">
+    <div class="modal-title"><h2 id="dialog-title">Алгоритмын сан</h2><button class="ico" id="close" aria-label="Хаах"><i data-i="close"></i></button></div>
+    <label class="query"><i data-i="search"></i><input id="search" autocomplete="off" type="search" aria-label="Сэдэв хайх" placeholder="Нэр эсвэл бодох асуудлаа хайх..."></label>
+    <div id="filters"></div><div id="results"></div>
+  </section>
+</div>
+<noscript>Алхамчилсан дүрслэлийг үзэхийн тулд JavaScript-ийг идэвхжүүлнэ үү.</noscript>
+<script src="core/engine.js"></script>
+
+<!-- Сэдэв тус бүр тайлбар, жишээ, ажиллах логикоо агуулна. -->
+<script src="algorithms/sorting/bubble.js"></script>
+<script src="algorithms/sorting/selection.js"></script>
+<script src="algorithms/sorting/insertion.js"></script>
+<script src="algorithms/sorting/merge.js"></script>
+<script src="algorithms/sorting/quick.js"></script>
+<script src="algorithms/sorting/heap.js"></script>
+<script src="algorithms/sorting/counting.js"></script>
+<script src="algorithms/sorting/radix.js"></script>
+<script src="algorithms/search/linear.js"></script>
+<script src="algorithms/search/binary.js"></script>
+<script src="algorithms/search/jump.js"></script>
+<script src="algorithms/array/brute.js"></script>
+<script src="algorithms/array/two.js"></script>
+<script src="algorithms/array/window.js"></script>
+<script src="algorithms/array/prefix.js"></script>
+<script src="algorithms/array/kadane.js"></script>
+<script src="algorithms/array/hashpair.js"></script>
+<script src="algorithms/structures/stack.js"></script>
+<script src="algorithms/structures/queue.js"></script>
+<script src="algorithms/structures/linked.js"></script>
+<script src="algorithms/structures/hashtable.js"></script>
+<script src="algorithms/structures/bst.js"></script>
+<script src="algorithms/structures/heapds.js"></script>
+
+<!-- Өөрийн шинэ файлуудыг энэ хэсэгт оруулна. -->
+<script src="algorithms/mine.js"></script>
+
+<script src="core/diagrams.js"></script>
+<script src="core/app.js"></script>
+</body>
+</html>
